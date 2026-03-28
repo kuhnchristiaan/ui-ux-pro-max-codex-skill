@@ -1,0 +1,9 @@
+﻿This repository republishes and adapts content from:
+https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+
+Purpose of adaptation:
+- Codex-compatible packaging
+- Symlink-free folder structure for cross-platform reliability
+- Path updates in skill examples
+
+Please refer to LICENSE for MIT terms.
